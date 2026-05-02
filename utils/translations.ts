@@ -1,0 +1,357 @@
+
+export type Language = 'en' | 'fr';
+
+export const translations = {
+  en: {
+    layout: {
+      dashboard: 'Overview',
+      workflows: 'Lifecycle Campaigns',
+      templates: 'Templates',
+      customers: 'Customers',
+      logs: 'SMS Logs',
+      settings: 'Settings',
+    },
+    dashboard: {
+      title: 'Dashboard',
+      subtitle: 'Real-time overview of your retargeting performance.',
+      liveUpdates: 'Live Updates',
+      kpi: {
+        revenue: 'Total Revenue',
+        smsSent: 'SMS Sent (7d)',
+        confirmedOrders: 'Confirmed Orders',
+        needsCall: 'Needs Call',
+        totalCustomers: 'Total Customers',
+      },
+      chart: {
+        title: 'Performance Trends',
+        sms: 'SMS',
+        orders: 'Orders',
+      },
+      funnel: {
+        title: 'SMS Conversion Funnel',
+        delivered: 'Delivered',
+        clicked: 'Clicked Link',
+        recovered: 'Recovered Order',
+      },
+      action: {
+        attention: 'Attention Needed',
+        allClear: 'All Clear',
+        needsCallText: 'orders require manual confirmation call.',
+        viewCallList: 'View Call List',
+        noActions: 'No pending actions. Great job!',
+      },
+      activity: {
+        title: 'Recent Activity',
+        viewAll: 'View All',
+        empty: 'No recent activity.',
+        smsSentTo: 'SMS Sent to',
+        newOrderFrom: 'New Order from',
+        workflow: 'Workflow',
+        status: 'Status',
+        amount: 'Amount',
+      }
+    },
+    workflows: {
+      title: 'Lifecycle Campaigns',
+      subtitle: 'Manage automated SMS campaigns based on order confirmation date.',
+      searchPlaceholder: 'Search campaigns...',
+      newWorkflow: 'New Campaign',
+      trigger: 'Day',
+      active: 'Active',
+      configure: 'Configure',
+      empty: 'No campaigns found matching your search.',
+      modal: {
+        newTitle: 'New Campaign',
+        editTitle: 'Edit Campaign',
+        nameLabel: 'Name',
+        keyLabel: 'Key (Unique ID)',
+        descriptionLabel: 'Description',
+        triggerTypeLabel: 'Trigger Type',
+        triggerEventLabel: 'Trigger Event',
+        configLabel: 'Configuration JSON',
+        cancel: 'Cancel',
+        save: 'Save Campaign',
+      }
+    },
+    templates: {
+      title: 'SMS Templates',
+      subtitle: 'Manage SMS message templates.',
+      newTemplate: 'New Template',
+      edit: 'Edit',
+      preview: 'Live Preview',
+      simulatedMsg: 'Simulated Message',
+      previewNote: 'Preview includes dummy data for placeholders. Actual rendering varies by device.',
+      modal: {
+        newTitle: 'New Template',
+        editTitle: 'Edit Template',
+        nameLabel: 'Template Name',
+        keyLabel: 'Key (Unique)',
+        languageLabel: 'Language',
+        bodyLabel: 'Message Body',
+        sendTimeLabel: 'Send Time (HH:MM)',
+        sendTimeHelp: 'Time when SMS should be sent (e.g., 09:00 for 9 AM)',
+        variableNote: 'Working Variables',
+        cancel: 'Cancel',
+        save: 'Save Template',
+      }
+    },
+    customers: {
+      title: 'Customers',
+      subtitle: 'View customer history and order status.',
+      filterAll: 'All Customers',
+      filterNeedsCall: 'Needs Call',
+      searchPlaceholder: 'Search phone or name...',
+      table: {
+        customer: 'Customer',
+        orders: 'Orders',
+        status: 'Current Status',
+        lastActive: 'Last Active',
+        details: 'Details',
+        noResults: 'No customers found matching your filters.',
+        vip: 'VIP'
+      },
+      drawer: {
+        vipCustomer: 'VIP Customer',
+        vipText: 'This customer has placed 2+ orders.',
+        totalOrders: 'Total Orders',
+        lifetimeValue: 'Lifetime Value',
+        timeline: 'Activity Timeline',
+        blockMarketing: 'Block Marketing (Opt-out)',
+        noActivity: 'No activity recorded.',
+      }
+    },
+    smsLogs: {
+      title: 'SMS Logs',
+      subtitle: 'History of all sent messages.',
+      failedSelected: 'Failed messages selected',
+      cancel: 'Cancel',
+      resendAll: 'Resend All',
+      filterWorkflow: 'All Workflows',
+      filterStatus: {
+        all: 'All Statuses',
+        sent: 'Sent',
+        failed: 'Failed'
+      },
+      table: {
+        time: 'Time',
+        to: 'To',
+        workflow: 'Workflow',
+        template: 'Template',
+        status: 'Status',
+        details: 'Details',
+        empty: 'No logs found matching your filters.',
+      },
+      modal: {
+        title: 'Confirm Bulk Resend',
+        message: 'Are you sure you want to resend',
+        messageSuffix: 'failed messages? This action cannot be undone.',
+        cancel: 'Cancel',
+        confirm: 'Resend',
+      }
+    },
+    settings: {
+      title: 'Settings',
+      subtitle: 'Configure your integrations and API keys.',
+      smsProvider: {
+        title: 'SMS Provider Configuration',
+        desc: 'Setup your connection to the SMS Gateway.',
+        urlLabel: 'Provider API URL',
+        senderIdLabel: 'Sender ID (Alpha Tag)',
+        senderIdHelp: "The name that appears on customers' phones.",
+        apiKeyLabel: 'API Key',
+      },
+      test: {
+        title: 'Test Connectivity',
+        button: 'Send Test SMS',
+        success: 'Message sent successfully! Check SMS Logs.',
+        error: 'Failed to send. Check console/logs.',
+      },
+      googleSheets: {
+        title: 'Google Sheets Integration',
+        desc: 'Orders are automatically synced from your Google Sheet.',
+        urlLabel: 'Store URL',
+        urlHint: 'This URL will be used in SMS messages (e.g., https://bayt-alhekma.com)',
+        connectionTitle: 'Google Sheets Connected',
+        connectionText: 'Your Google Sheet is connected and orders are being synced automatically. Sheet ID:',
+        save: 'Save Settings',
+        saved: 'Saved Successfully',
+      }
+    }
+  },
+  fr: {
+    layout: {
+      dashboard: 'Aperçu',
+      workflows: 'Flux SMS',
+      templates: 'Modèles',
+      customers: 'Clients',
+      logs: 'Journaux',
+      settings: 'Paramètres',
+    },
+    dashboard: {
+      title: 'Tableau de bord',
+      subtitle: 'Aperçu en temps réel de vos performances de reciblage.',
+      liveUpdates: 'Mises à jour',
+      kpi: {
+        revenue: 'Revenu Total',
+        smsSent: 'SMS Envoyés (7j)',
+        confirmedOrders: 'Commandes Confirmées',
+        needsCall: 'Appel Requis',
+        totalCustomers: 'Total Clients',
+      },
+      chart: {
+        title: 'Tendances de performance',
+        sms: 'SMS',
+        orders: 'Commandes',
+      },
+      funnel: {
+        title: 'Entonnoir de conversion SMS',
+        delivered: 'Livré',
+        clicked: 'Lien Cliqué',
+        recovered: 'Commande Récupérée',
+      },
+      action: {
+        attention: 'Attention Requise',
+        allClear: 'Tout est bon',
+        needsCallText: 'commandes nécessitent une confirmation manuelle.',
+        viewCallList: 'Voir la liste',
+        noActions: 'Aucune action en attente. Bon travail !',
+      },
+      activity: {
+        title: 'Activité Récente',
+        viewAll: 'Voir tout',
+        empty: 'Aucune activité récente.',
+        smsSentTo: 'SMS envoyé à',
+        newOrderFrom: 'Nouvelle commande de',
+        workflow: 'Flux',
+        status: 'Statut',
+        amount: 'Montant',
+      }
+    },
+    workflows: {
+      title: 'Campagnes de Cycle de Vie',
+      subtitle: 'Gérez les campagnes SMS automatiques basées sur la date de confirmation de commande.',
+      searchPlaceholder: 'Rechercher des campagnes...',
+      newWorkflow: 'Nouvelle Campagne',
+      trigger: 'Jour',
+      active: 'Actif',
+      configure: 'Configurer',
+      empty: 'Aucune campagne trouvée.',
+      modal: {
+        newTitle: 'Nouveau Flux',
+        editTitle: 'Modifier le Flux',
+        nameLabel: 'Nom',
+        keyLabel: 'Clé (ID Unique)',
+        descriptionLabel: 'Description',
+        triggerTypeLabel: 'Type de Déclencheur',
+        triggerEventLabel: 'Événement',
+        configLabel: 'Configuration JSON',
+        cancel: 'Annuler',
+        save: 'Enregistrer',
+      }
+    },
+    templates: {
+      title: 'Modèles SMS',
+      subtitle: 'Gérez les modèles de messages SMS.',
+      newTemplate: 'Nouveau Modèle',
+      edit: 'Modifier',
+      preview: 'Aperçu en direct',
+      simulatedMsg: 'Message Simulé',
+      previewNote: 'L\'aperçu inclut des données factices. Le rendu réel varie selon l\'appareil.',
+      modal: {
+        newTitle: 'Nouveau Modèle',
+        editTitle: 'Modifier le Modèle',
+        nameLabel: 'Nom du Modèle',
+        keyLabel: 'Clé (Unique)',
+        languageLabel: 'Langue',
+        bodyLabel: 'Corps du Message',
+        sendTimeLabel: 'Heure d\'envoi (HH:MM)',
+        sendTimeHelp: 'Heure à laquelle le SMS doit être envoyé (ex: 09:00 pour 9h)',
+        variableNote: 'Variables Disponibles',
+        cancel: 'Annuler',
+        save: 'Enregistrer',
+      }
+    },
+    customers: {
+      title: 'Clients',
+      subtitle: 'Consultez l\'historique client et le statut des commandes.',
+      filterAll: 'Tous les Clients',
+      filterNeedsCall: 'Appel Requis',
+      searchPlaceholder: 'Rechercher téléphone ou nom...',
+      table: {
+        customer: 'Client',
+        orders: 'Commandes',
+        status: 'Statut Actuel',
+        lastActive: 'Dernière Activité',
+        details: 'Détails',
+        noResults: 'Aucun client trouvé correspondant à vos filtres.',
+        vip: 'VIP'
+      },
+      drawer: {
+        vipCustomer: 'Client VIP',
+        vipText: 'Ce client a passé 2+ commandes.',
+        totalOrders: 'Total Commandes',
+        lifetimeValue: 'Valeur à Vie',
+        timeline: 'Chronologie d\'activité',
+        blockMarketing: 'Bloquer Marketing (Opt-out)',
+        noActivity: 'Aucune activité enregistrée.',
+      }
+    },
+    smsLogs: {
+      title: 'Journaux SMS',
+      subtitle: 'Historique de tous les messages envoyés.',
+      failedSelected: 'messages échoués sélectionnés',
+      cancel: 'Annuler',
+      resendAll: 'Renvoyer Tout',
+      filterWorkflow: 'Tous les Flux',
+      filterStatus: {
+        all: 'Tous les Statuts',
+        sent: 'Envoyé',
+        failed: 'Échoué'
+      },
+      table: {
+        time: 'Heure',
+        to: 'À',
+        workflow: 'Flux',
+        template: 'Modèle',
+        status: 'Statut',
+        details: 'Détails',
+        empty: 'Aucun journal trouvé.',
+      },
+      modal: {
+        title: 'Confirmer le Renvoi Groupé',
+        message: 'Êtes-vous sûr de vouloir renvoyer',
+        messageSuffix: 'messages échoués ? Cette action est irréversible.',
+        cancel: 'Annuler',
+        confirm: 'Renvoyer',
+      }
+    },
+    settings: {
+      title: 'Paramètres',
+      subtitle: 'Configurez vos intégrations et clés API.',
+      smsProvider: {
+        title: 'Configuration Fournisseur SMS',
+        desc: 'Configurez votre connexion à la passerelle SMS.',
+        urlLabel: 'URL API Fournisseur',
+        senderIdLabel: 'ID Expéditeur (Alpha Tag)',
+        senderIdHelp: "Le nom qui apparaît sur le téléphone des clients.",
+        apiKeyLabel: 'Clé API',
+      },
+      test: {
+        title: 'Tester la Connectivité',
+        button: 'Envoyer SMS Test',
+        success: 'Message envoyé avec succès ! Vérifiez les journaux.',
+        error: 'Échec de l\'envoi. Vérifiez la console.',
+      },
+      googleSheets: {
+        title: 'Intégration Google Sheets',
+        desc: 'Les commandes sont synchronisées automatiquement depuis votre Google Sheet.',
+        urlLabel: 'URL de la boutique',
+        urlHint: 'Cette URL sera utilisée dans les messages SMS (ex: https://bayt-alhekma.com)',
+        connectionTitle: 'Google Sheets Connecté',
+        connectionText: 'Votre Google Sheet est connecté et les commandes sont synchronisées automatiquement. ID de la feuille :',
+        save: 'Enregistrer les paramètres',
+        saved: 'Enregistré avec succès',
+      }
+    }
+  }
+};

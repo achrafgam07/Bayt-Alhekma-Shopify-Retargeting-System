@@ -1,0 +1,5 @@
+{
+  "name": "Bayt Alhekma Retargeting",
+  "description": "Internal dashboard for managing SMS retargeting flows, abandoned checkouts, and COD order confirmations.",
+  "requestFramePermissions": []
+}

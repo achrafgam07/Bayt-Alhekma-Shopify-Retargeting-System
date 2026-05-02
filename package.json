@@ -1,0 +1,51 @@
+{
+  "name": "bayt-alhekma-retargeting",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run backend:build && vite build",
+    "build:frontend": "vite build",
+    "preview": "vite preview",
+    "start": "node backend/dist/index.js",
+    "init-templates": "tsx backend/scripts/init-templates.ts",
+    "verify-templates": "tsx backend/scripts/verify-templates.ts",
+    "test-connection": "tsx backend/scripts/test-connection.ts",
+    "debug-sheets": "tsx backend/scripts/debug-sheets.ts",
+    "backend:dev": "tsx backend/index.ts",
+    "backend:build": "cd backend && ../node_modules/.bin/tsc"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.14.0",
+    "@types/node-cron": "^3.0.11",
+    "@vitejs/plugin-react": "^5.0.0",
+    "autoprefixer": "^10.4.23",
+    "better-sqlite3": "^12.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "esbuild": "^0.27.2",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "googleapis": "^169.0.0",
+    "lucide-react": "^0.555.0",
+    "node-cron": "^4.2.1",
+    "postcss": "^8.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "recharts": "^2.12.7",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0"
+  }
+}
